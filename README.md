@@ -170,8 +170,12 @@ and currently learning more about deep learning, retrieval, and problem solving.
 
 <div align="center">
 
-## 🐍 Contribution Snake
+## 👾 Contribution Arcade
 
-<img src="https://raw.githubusercontent.com/GazalThakur/GazalThakur/gh-pages/github-contribution-grid-snake.svg" alt="GitHub Contribution Snake" />
-
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/GazalThakur/GazalThakur/output/pacman-contribution-graph-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/GazalThakur/GazalThakur/output/pacman-contribution-graph.svg">
+    <img alt="Pac-Man contribution graph" src="https://raw.githubusercontent.com/GazalThakur/GazalThakur/output/pacman-contribution-graph.svg">
+  </picture>
 </div>
